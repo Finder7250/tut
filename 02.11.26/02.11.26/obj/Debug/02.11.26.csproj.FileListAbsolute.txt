@@ -1,0 +1,7 @@
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\bin\Debug\02.11.26.exe.config
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\bin\Debug\02.11.26.exe
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\bin\Debug\02.11.26.pdb
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\obj\Debug\02.11.26.csproj.AssemblyReference.cache
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\obj\Debug\02.11.26.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\obj\Debug\02.11.26.exe
+C:\Users\Victor\Desktop\Projects\Системное программирование\02.11.26\02.11.26\obj\Debug\02.11.26.pdb
